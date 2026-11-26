@@ -67,6 +67,7 @@
   }
   .entry-head .title { font-weight: 700; }
   .entry-head .aux { color: var(--link); font-size: .92rem; white-space: nowrap; }
+  .entry-head .date { font-size: .92rem; white-space: nowrap; }
   .entry-sub {
     display: flex;
     justify-content: space-between;
@@ -91,17 +92,18 @@
   }
 
   @media print {
-    @page { size: letter; margin: 0.5in 0.62in; }
-    body { background: #fff; font-size: 10pt; line-height: 1.3; }
+    @page { size: letter; margin: 0.35in 0.55in; }
+    body { background: #fff; font-size: 10pt; line-height: 1.2; }
     .page { margin: 0; max-width: none; padding: 0; box-shadow: none; }
-    h1 { font-size: 17pt; margin-bottom: .18rem; }
-    .contact { font-size: 9.5pt; margin-bottom: .85rem; }
-    h2 { font-size: 9pt; margin: 9pt 0 .08rem; padding-bottom: .16rem; }
-    .entry { margin-top: .5rem; }
-    section > p { margin: .3rem 0; }
-    ul { margin-top: .22rem; }
-    li { margin: .1rem 0; }
-    .entry-head .aux, .entry-sub { font-size: 9pt; }
+    h1 { font-size: 17pt; margin-bottom: .1rem; }
+    .contact { font-size: 9.5pt; margin-bottom: .5rem; }
+    h2 { font-size: 9pt; margin: 8pt 0 .05rem; padding-bottom: .12rem; }
+    .entry { margin-top: .38rem; }
+    section > p { margin: .25rem 0; }
+    ul { margin-top: .12rem; }
+    li { margin: .04rem 0; }
+    .skills p { margin: .08rem 0; }
+    .entry-head .aux, .entry-head .date, .entry-sub { font-size: 9.5pt; }
     a { color: #000; }
     .contact a, .entry-head .aux { color: #000; }
   }
@@ -126,9 +128,7 @@
       <div class="entry-head"><span class="title">California State University, San Bernardino</span></div>
       <div class="entry-sub"><span>B.S. Computer Engineering — ABET-accredited (EAC)</span><span class="when">Expected May 2028</span></div>
       <ul>
-        <li>Cumulative GPA: 3.73</li>
-        <li>Dean&rsquo;s List — Spring 2026</li>
-        <li>Member, IEEE (CSUSB Student Branch) and Computer Science and Engineering Club — Fall 2026</li>
+        <li>Cumulative GPA: 3.73 — Dean&rsquo;s List, Spring 2026</li>
       </ul>
     </div>
 
@@ -159,7 +159,7 @@
       <ul>
         <li>Built a zero-dependency CLI that logs matches to JSON and reports K/D and win rate using only argparse and json.</li>
         <li>Designed an add / list / stats subcommand interface with typed arguments, rejecting malformed input at parse time.</li>
-        <li>Handled failure cases the happy path hides: malformed JSON falls back to an empty dataset, and zero-death aggregates avoid a division-by-zero crash.</li>
+        <li>Handled failure cases: malformed JSON falls back to an empty dataset; zero-death stats avoid a division-by-zero crash.</li>
         <li>Rewrote an earlier prototype from scratch after learning argparse, turning it into a scriptable, composable tool.</li>
       </ul>
     </div>
@@ -191,10 +191,37 @@
     </div>
   </section>
 
+  <section>
+    <h2>Activities</h2>
+
+    <div class="entry">
+      <div class="entry-head"><span class="title">YoteUp — Campus Social App, CSE Club</span><span class="date">Fall 2026 – Present</span></div>
+      <div class="entry-sub"><span>React Native, Expo</span></div>
+      <ul>
+        <li>Directed AI coding agents (Claude Code) to build the Discover, Create, Messages, and Profile tabs and friend requests (<span style="white-space: nowrap">72 files</span>) in the club&rsquo;s 5-tab app; tested each change in the iOS Simulator and reviewed it before pushing.</li>
+        <li>Specified and reviewed an event details screen and an RSVP toggle, with RSVPs kept in sync across Home, the event screen, and the dashboard by one app-wide state (429 lines, 5 files).</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head"><span class="title">Robot Arm — CSE Club</span><span class="date">October 2026 – Present</span></div>
+      <div class="entry-sub"><span>AutoCAD, KiCad, Arduino</span></div>
+      <ul>
+        <li>Model parts in AutoCAD, wire the circuit, and draw the schematic and PCB in KiCad for a 4-servo, 2-axis arm in a team of 4.</li>
+        <li>Program and test the Arduino servo control, working toward a running arm for the end-of-semester presentation.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head"><span class="title">IEEE — CSUSB Student Branch</span><span class="date">Fall 2026 – Present</span></div>
+      <div class="entry-sub"><span>Member</span></div>
+    </div>
+  </section>
+
   <section class="skills">
     <h2>Technical Skills</h2>
     <p><strong>Languages:</strong> Python, Bash, HTML/CSS</p>
-    <p><strong>Tools:</strong> Git, GitHub, GDB, Neovim, LM Studio</p>
+    <p><strong>Tools:</strong> Git, GitHub, GDB, Neovim, LM Studio, Expo, Arduino, KiCad, AutoCAD</p>
     <p><strong>Environments:</strong> Linux (Arch, Ubuntu), macOS, Windows</p>
   </section>
 
